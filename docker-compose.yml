@@ -17,7 +17,7 @@ services:
       - "${DUMBTERM_PORT:-3000}:3000"
     environment:
       TZ: ${DUMBTERM_TZ:-Europe/Madrid}
-      SITE_TITLE: ${DUMBTERM_SITE_TITLE:-xaviblanes_NP}
+      SITE_TITLE: ${DUMBTERM_SITE_TITLE:-xaviblanes_☁️_privat}
       DUMBTERM_PIN: ${DUMBTERM_PIN:-1234}
       BASE_URL: ${DUMBTERM_BASE_URL:-http://localhost:3000}
       DOCKER_HOST: tcp://dind-daemon:2375
