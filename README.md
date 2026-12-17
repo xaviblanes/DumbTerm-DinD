@@ -40,32 +40,3 @@ Obri el navegador i entra a:
 http://localhost:3000
 ```
 *(Si l'has desplegat en un servidor remot, substitueix `localhost` per la IP del servidor).*
-
-* **PIN per defecte:** `1234`
-
----
-
-## Comandes útils de manteniment
-
-* **Netejar la sessió (esborrar tots els contenidors i imatges creats dins de la terminal):**
-  ```bash
-  sudo docker compose restart
-  ```
-
-* **Aturar i eliminar l'entorn complet:**
-  ```bash
-  sudo docker compose down
-  ```
-
----
-
-## Personalització (Variables d'entorn)
-
-Pots modificar els paràmetres principals editant el fitxer `docker-compose.yml` o creant un fitxer `.env` a la mateixa carpeta:
-
-| Variable | Valor per defecte | Descripció |
-| :--- | :--- | :--- |
-| `DUMBTERM_PORT` | `3000` | Port web d'accés a la terminal. |
-| `DUMBTERM_PIN` | `1234` | PIN d'accés (deixa'l buit per a desactivar-lo). |
-| `DUMBTERM_SITE_TITLE` | `☁ xaviblanes_NP` | Títol que es mostra a la capçalera web. |
-| `DUMBTERM_TZ` | `Europe/Madrid` | Zona horària del contenidor. |
