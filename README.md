@@ -9,7 +9,7 @@ Entorn lleuger de terminal web efímera amb **Docker-in-Docker (DinD)** aïllat,
 * **Interfície web minimalista:** Accés directe a una terminal interactiva des del navegador mitjançant WebSockets.
 * **Motor Docker aïllat (DinD):** Utilitza un dimoni `docker:dind` independent connectat per xarxa interna, sense compartir el sòcol Docker del servidor real.
 * **Sessions 100 % efímeres:** L'emmagatzematge de Docker (`/var/lib/docker`) funciona en memòria RAM (`tmpfs`), de manera que tot desapareix en reiniciar el contenidor.
-* **Protecció per PIN:** Accés protegit mitjançant codi numèric (1234 per defecte) configurable.
+* **Protecció per PIN:** Accés protegit mitjançant codi numèric configurable.
 
 ---
 
@@ -24,7 +24,7 @@ Entorn lleuger de terminal web efímera amb **Docker-in-Docker (DinD)** aïllat,
 
 ### 1. Clona el repositori
 ```bash
-git clone https://github.com
+git clone https://github.com](https://github.com/xaviblanes/DumbTerm-DinD.git
 cd DumbTerm-DinD
 ```
 
