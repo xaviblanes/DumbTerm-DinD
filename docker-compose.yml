@@ -4,6 +4,41 @@ services:
     container_name: dumbterm-dind
     restart: unless-stopped
     privileged: true
+    ports:
+      # --- Web y Proxies (Nginx, Apache, Caddy, Traefik) ---
+      - "80:80"
+      - "443:443"
+      - "8000-8100:8000-8100"   # Python, Django, Uvicorn, Tomcat, Portainer (8000), alternativos web (8080, 8081...)
+      - "8443:8443"             # HTTPS alternativo
+      - "8888:8888"             # Jupyter Notebook
+
+      # --- Desarrollo Frontend / Backend (Node, React, Vite, Next.js, Go, Ruby) ---
+      - "3000-3010:3000-3010"   # Node.js, React, Next.js, Grafana (3000), Ruby on Rails (3000)
+      - "4200:4200"             # Angular
+      - "5000-5005:5000-5005"   # Flask, Docker Registry (5000), .NET
+      - "5173:5173"             # Vite
+
+      # --- Bases de Datos ---
+      - "3306:3306"             # MySQL / MariaDB
+      - "5432:5432"             # PostgreSQL
+      - "27017:27017"           # MongoDB
+      - "6379:6379"             # Redis
+      - "11211:11211"           # Memcached
+      - "9042:9042"             # Cassandra
+
+      # --- Búsqueda, Colas y Mensajería ---
+      - "9200:9200"             # Elasticsearch
+      - "5601:5601"             # Kibana
+      - "5672:5672"             # RabbitMQ (AMQP)
+      - "15672:15672"           # RabbitMQ (Panel Web)
+      - "9092:9092"             # Apache Kafka
+      - "1883:1883"             # Mosquitto (MQTT)
+
+      # --- Monitorización y DevOps (Prometheus, Grafana, Jenkins, SonarQube, MinIO) ---
+      - "9000-9001:9000-9001"   # MinIO, Portainer (9000), SonarQube (9000), PHP-FPM
+      - "9090:9090"             # Prometheus, Cockpit
+      - "9100:9100"             # Node Exporter
+      - "2375:2375"             # Docker API (sin TLS)
     environment:
       DOCKER_TLS_CERTDIR: ""
     tmpfs:
