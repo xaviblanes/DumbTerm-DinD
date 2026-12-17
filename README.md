@@ -28,19 +28,13 @@ git clone https://github.com/xaviblanes/DumbTerm-DinD.git
 cd DumbTerm-DinD
 ```
 
-### 2. Revisa el nom del `Dockerfile` *(Important)*
-Si l'arxiu del repositori es diu `dockerfile` en minúscules, canvia-li el nom a majúscula inicial perquè Docker Compose el detecte automàticament (o assegura't d'indicar-ho al `docker-compose.yml`):
-```bash
-mv dockerfile Dockerfile
-```
-
-### 3. Construeix i arranca l'entorn
+### 2. Construeix i arranca l'entorn
 Executa la comanda següent per a compilar la imatge amb el client CLI de Docker i alçar els contenidors en segon pla:
 ```bash
 sudo docker compose up -d --build
 ```
 
-### 4. Accedeix des del navegador
+### 3. Accedeix des del navegador
 Obri el navegador i entra a:
 ```text
 http://localhost:3000
