@@ -2,6 +2,7 @@ services:
   dind-daemon:
     image: docker:27-dind
     container_name: dumbterm-dind
+    restart: unless-stopped
     privileged: true
     environment:
       DOCKER_TLS_CERTDIR: ""
