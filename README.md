@@ -24,7 +24,7 @@ Entorn lleuger de terminal web efímera amb **Docker-in-Docker (DinD)** aïllat,
 
 ### 1. Clona el repositori
 ```bash
-git clone https://github.com](https://github.com/xaviblanes/DumbTerm-DinD.git
+git clone https://github.com/xaviblanes/DumbTerm-DinD.git
 cd DumbTerm-DinD
 ```
 
