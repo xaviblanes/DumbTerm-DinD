@@ -5,13 +5,13 @@ services:
     restart: unless-stopped
     privileged: true
     ports:
-      - "80:80"
+      - "81-99:81-99"
       - "443:443"
       - "1883:1883"
       - "3001-3010:3001-3010"   # sin el 3000, que es de DumbTerm
       - "3306:3306"
       - "4200:4200"
-      - "5000-5005:5000-5005"
+      - "5000-5015:5000-5015"
       - "5173:5173"
       - "5432:5432"
       - "5601:5601"
@@ -29,7 +29,6 @@ services:
       - "11211:11211"
       - "15672:15672"
       - "27017:27017"
-      # El 2375 NO se publica
     environment:
       DOCKER_TLS_CERTDIR: ""
     tmpfs:
@@ -45,7 +44,7 @@ services:
       - "3000:3000"
     environment:
       TZ: Europe/Madrid
-      SITE_TITLE: xaviblanes_☁️_privat
+      SITE_TITLE: xaviblanes_privat
       BASE_URL: http://0.0.0.0:3000
       DOCKER_HOST: tcp://dind-daemon:2375
 
